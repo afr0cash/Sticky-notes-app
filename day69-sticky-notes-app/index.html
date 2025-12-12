@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sticky Notes App · Day 69</title>
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="app">
+      <header class="header">
+        <div class="header-content">
+          <div class="logo">
+            <svg
+              width="28"
+              height="28"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <path
+                d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M14 2v6h6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M16 13H8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M16 17H8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M10 9H8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+            <h1>Sticky Notes</h1>
+          </div>
+          <button class="add-note-btn" id="add-note-btn">
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <line x1="12" y1="5" x2="12" y2="19"></line>
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+            </svg>
+            Add Note
+          </button>
+        </div>
+      </header>
+
+      <main class="main-content">
+        <div class="notes-container" id="notes-container">
+          <!-- Notes will be dynamically added here -->
+          <div class="empty-state" id="empty-state">
+            <svg
+              width="64"
+              height="64"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5"
+            >
+              <path
+                d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M14 2v6h6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+            <h3>No notes yet</h3>
+            <p>Click "Add Note" to create your first sticky note!</p>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <!-- Color Picker Modal -->
+    <div class="color-picker-modal" id="color-picker-modal">
+      <div class="color-picker-content">
+        <h3>Choose a color</h3>
+        <div class="color-options">
+          <button
+            class="color-option"
+            data-color="yellow"
+            style="background-color: #fef08a"
+          ></button>
+          <button
+            class="color-option"
+            data-color="pink"
+            style="background-color: #fce7f3"
+          ></button>
+          <button
+            class="color-option"
+            data-color="blue"
+            style="background-color: #dbeafe"
+          ></button>
+          <button
+            class="color-option"
+            data-color="green"
+            style="background-color: #dcfce7"
+          ></button>
+          <button
+            class="color-option"
+            data-color="purple"
+            style="background-color: #e9d5ff"
+          ></button>
+          <button
+            class="color-option"
+            data-color="orange"
+            style="background-color: #fed7aa"
+          ></button>
+        </div>
+        <button class="close-color-picker" id="close-color-picker">Close</button>
+      </div>
+    </div>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
+
